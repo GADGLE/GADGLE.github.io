@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Josué Llancari · Desarrollador web y QA en Lima</title>
+<meta name="description" content="Desarrollador web en Lima, Perú. Sitios rápidos y accesibles para pymes, tiendas online y pruebas automatizadas con Playwright.">
+<style>
+  :root { --bg:#f7f7f5; --ink:#18181b; --muted:#5b5b66; --brand:#1d4ed8; --line:#e4e4e7; --card:#fff; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+  * { box-sizing:border-box; }
+  body { margin:0; line-height:1.6; }
+  a { color:var(--brand); }
+  :focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
+  .skip { position:absolute; left:-999px; } .skip:focus { left:1rem; top:1rem; background:#fff; padding:.5rem 1rem; }
+  header, main, footer { max-width:960px; margin:0 auto; padding:0 1.25rem; }
+  nav { display:flex; justify-content:space-between; align-items:center; padding:1.25rem 0; flex-wrap:wrap; gap:.5rem; }
+  nav ul { display:flex; gap:1.25rem; list-style:none; margin:0; padding:0; }
+  nav a { text-decoration:none; font-weight:600; }
+  .name { font-weight:800; font-size:1.15rem; color:var(--ink); text-decoration:none; }
+  .hero { padding:3rem 0 2rem; }
+  .hero h1 { font-size:clamp(2rem,5vw,3rem); line-height:1.1; margin:0 0 .75rem; }
+  .hero p { font-size:1.15rem; color:var(--muted); max-width:640px; }
+  .btn { display:inline-block; padding:.65rem 1.2rem; border-radius:999px; background:var(--brand); color:#fff; text-decoration:none; font-weight:600; margin:.5rem .5rem 0 0; }
+  .btn.ghost { background:transparent; color:var(--brand); border:2px solid var(--brand); }
+  section { padding:2rem 0; border-top:1px solid var(--line); }
+  h2 { font-size:1.6rem; margin:0 0 1rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:1rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1.25rem; display:flex; flex-direction:column; gap:.5rem; }
+  .card h3 { margin:0; font-size:1.15rem; }
+  .tag { display:inline-block; font-size:.8rem; background:#eef2ff; color:#3730a3; border-radius:999px; padding:.1rem .6rem; margin:0 .3rem .3rem 0; }
+  .muted { color:var(--muted); }
+  .links a { margin-right:1rem; font-weight:600; }
+  ul.clean { padding-left:1.1rem; margin:.25rem 0; }
+  .timeline { list-style:none; padding:0; margin:0; }
+  .timeline li { padding:.75rem 0; border-bottom:1px solid var(--line); }
+  .timeline strong { display:block; }
+  footer { padding:2rem 1.25rem 3rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header>
+  <nav aria-label="Principal">
+    <a class="name" href="#">Josué Llancari</a>
+    <ul>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+  <div class="hero">
+    <h1>Desarrollador web en Lima</h1>
+    <p>Construyo sitios rápidos, accesibles y bien posicionados para pequeñas y medianas empresas, y los pruebo con pruebas automatizadas para que funcionen como deben. Vengo de la atención al cliente, así que explico lo técnico con palabras simples.</p>
+    <a class="btn" href="#proyectos">Ver proyectos</a>
+    <a class="btn ghost" href="#contacto">Contactarme</a>
+  </div>
+
+  <section id="proyectos" aria-labelledby="t-proyectos">
+    <h2 id="t-proyectos">Proyectos</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Tienda online Cafecity</h3>
+        <p class="muted">Café de especialidad · demo reconstruida en 2026 del proyecto de 2025</p>
+        <p>Catálogo, carrito, pedido por WhatsApp con un clic y compra sin registrarse, con pagos por Yape, Plin, transferencia o contra entrega, pensados para evitar comisiones de pasarela.</p>
+        <p><span class="tag">JavaScript</span><span class="tag">Accesibilidad</span><span class="tag">GitHub Pages</span></p>
+        <p class="links"><a href="https://gadgle.github.io/cafecity-demo/">Ver demo</a><a href="https://github.com/GADGLE/cafecity-demo">Código</a></p>
+      </article>
+      <article class="card">
+        <h3>QA de la tienda Cafecity</h3>
+        <p class="muted">Aseguramiento de la calidad</p>
+        <p>Plan de pruebas, 28 casos de prueba, escenarios en Gherkin y una suite de Playwright que corre en GitHub Actions en escritorio y celular. Encontré y documenté 2 defectos, que luego se corrigieron con pruebas de regresión.</p>
+        <p><span class="tag">Playwright</span><span class="tag">TypeScript</span><span class="tag">axe-core</span><span class="tag">CI/CD</span></p>
+        <p class="links"><a href="https://github.com/GADGLE/qa-cafecity-demo">Ver proyecto</a></p>
+      </article>
+      <article class="card">
+        <h3>Sitio corporativo de Frionovo Ingenieros</h3>
+        <p class="muted">Empresa de climatización (HVAC) · freelance, desde agosto de 2026</p>
+        <p>Nuevo sitio estático con Astro y TypeScript: servicios en tres niveles, un catálogo de 12 marcas y un gestor de contenidos basado en Git para que el personal publique noticias y proyectos sin ayuda técnica. Enfocado en velocidad, accesibilidad y posicionamiento en Google y en asistentes de IA.</p>
+        <p><span class="tag">Astro</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">SEO</span></p>
+        <p class="muted">Proyecto de cliente en curso; el código es privado.</p>
+      </article>
+      <article class="card">
+        <h3>Sitio web de Espacio Sin Límites</h3>
+        <p class="muted">Muebles de hogar · freelance, junio de 2026</p>
+        <p>Sitio de presentación del negocio construido con Astro. No llegó a publicarse porque el dueño cambió de planes.</p>
+        <p><span class="tag">Astro</span></p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-habilidades">
+    <h2 id="t-habilidades">Habilidades</h2>
+    <div class="grid">
+      <div class="card"><h3>Desarrollo web</h3><p>JavaScript, TypeScript, Astro, React, HTML, CSS, Tailwind CSS, Node.js, SEO técnico y accesibilidad.</p></div>
+      <div class="card"><h3>Calidad (QA)</h3><p>Diseño de casos de prueba, valores límite y particiones, reportes de defectos, Gherkin, Playwright y axe-core.</p></div>
+      <div class="card"><h3>Sistemas y soporte</h3><p>Linux (Debian, Arch) y Windows, servidor doméstico con Samba, redes, scripts en Python, Git y GitHub Actions.</p></div>
+    </div>
+  </section>
+
+  <section id="experiencia" aria-labelledby="t-experiencia">
+    <h2 id="t-experiencia">Experiencia</h2>
+    <ul class="timeline">
+      <li><strong>Desarrollador web independiente · jul. 2025 – actualidad</strong><span class="muted">Frionovo Ingenieros, Cafecity, Espacio Sin Límites. Levantamiento de requerimientos con dueños y gerentes, desarrollo y asesoría técnica.</span></li>
+      <li><strong>Asesor de atención y ventas telefónicas · Honestia · 2025</strong><span class="muted">Atención a clientes en España para la campaña de Euskaltel.</span></li>
+      <li><strong>Formación</strong><span class="muted">Programa de desarrollo web full stack, Coding Dojo (2022) · Curso de redes inalámbricas (2017) · Inglés intermedio (B2)</span></li>
+    </ul>
+  </section>
+
+  <section id="contacto" aria-labelledby="t-contacto">
+    <h2 id="t-contacto">Contacto</h2>
+    <p>Busco un puesto de desarrollador web, QA o soporte TI en Lima, presencial, híbrido o remoto. Disponibilidad inmediata.</p>
+    <p class="links">
+      <a href="mailto:jochilate@hotmail.com">jochilate@hotmail.com</a>
+      <a href="https://www.linkedin.com/in/josue-llancari-8a0451210">LinkedIn</a>
+      <a href="https://github.com/GADGLE">GitHub</a>
+    </p>
+  </section>
+</main>
+<footer>© 2026 Josué Llancari · La Molina, Lima</footer>
+</body>
+</html>
