@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caso de estudio: de consultas pequeñas a obras grandes · Josué Llancari</title>
+<meta name="description" content="Caso de estudio del sitio B2B de una empresa de ingeniería HVAC de Lima: páginas por sector, consultas calificadas en origen y analítica sin cookies que une la visita con el contrato.">
+<meta property="og:title" content="De consultas pequeñas a obras grandes, con un embudo medido de punta a punta">
+<meta property="og:description" content="Páginas por sector, 33 fichas de obra, consultas calificadas y analítica sin cookies. Caso de estudio de Josué Llancari.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="gadgle.github.io, inicio"><b>gadgle</b><span>.github.io</span></a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="index.html#proyectos">Proyectos</a></li>
+        <li><a href="index.html#clientes">Clientes</a></li>
+        <li><a href="caso-hvac.html" aria-current="page">Caso de estudio</a></li>
+        <li><a href="index.html#experiencia">Experiencia</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <p class="crumbs"><a href="index.html">Inicio</a> / <a href="index.html#proyectos">Proyectos</a> / Caso de estudio</p>
+
+    <header class="cs-head">
+      <p class="mono" style="margin:0;font-size:.75rem">Caso de estudio · ingeniería HVAC · Lima</p>
+      <h1>De consultas pequeñas a obras grandes<span class="dot" aria-hidden="true"></span></h1>
+      <p class="cs-lead">Rediseñé cómo el sitio de una empresa de ingeniería HVAC presenta su experiencia, califiqué cada consulta en su origen y monté una medición sin cookies que une la visita con el contrato.</p>
+      <ul class="cs-meta">
+        <li><b>Rol</b>Desarrollador único del sitio</li>
+        <li><b>Cliente</b>Empresa HVAC con más de cuatro décadas de obras en hospitales, industria y edificios corporativos</li>
+        <li><b>Stack</b>Astro, Tailwind CSS, PHP, Python, Umami Cloud, Search Console API</li>
+        <li><b>Estado</b>Construido, probado y listo para subir en diciembre de 2026</li>
+      </ul>
+      <p class="note"><b>Versión anónima</b><span>La empresa todavía no autoriza que se la nombre: este caso no incluye su nombre, su dominio, sus clientes ni capturas. Las cifras son reales y cada una lleva su fuente.</span></p>
+    </header>
+
+    <div class="stats" aria-label="El trabajo en cifras">
+      <div class="stat"><strong>33</strong><span>fichas de obra, 10 separadas de fichas que agrupaban varias</span></div>
+      <div class="stat"><strong>1,760</strong><span>enlaces de contacto medidos en 110 páginas</span></div>
+      <div class="stat"><strong>326/326</strong><span>comprobaciones del banco de pruebas en Docker</span></div>
+      <div class="stat"><strong>0</strong><span>cookies: sin banner de consentimiento</span></div>
+    </div>
+
+    <section class="cs-sec" aria-labelledby="s1">
+      <header><span class="num">01</span><h2 id="s1">El problema</h2></header>
+      <div class="cs-body">
+        <p>Entre septiembre y noviembre de 2026 el sitio recibió <strong>12 consultas</strong>, y la mayoría eran trabajos pequeños. Salían caros: visitas de ingenieros y documentos técnicos que el cliente usaba después para contratar a otra empresa más barata. El objetivo era atraer obras grandes e industriales sin desatender las pequeñas.</p>
+
+        <figure class="chart" style="margin-left:0;margin-right:0">
+          <figcaption class="chart-title">Las 12 consultas de sep.–nov. 2026, por tamaño</figcaption>
+          <div class="dots" role="img" aria-label="1 hospital grande, 2 oficinas de tamaño medio a grande y 9 trabajos pequeños">
+            <i class="big"></i><i class="mid"></i><i class="mid"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <ul class="legend">
+            <li><i style="background:var(--ink)"></i>Hospital grande: 1</li>
+            <li><i style="background:var(--y)"></i>Oficinas de tamaño medio a grande: 2</li>
+            <li><i></i>Trabajos pequeños: 9</li>
+          </ul>
+          <p class="src">Fuente: recuento del administrador de la empresa, 30/11/2026.</p>
+        </figure>
+
+        <h3>Search Console explicaba en parte el porqué</h3>
+        <p>El sitio se encontraba por productos y servicios sueltos, no por las obras que la empresa quería conseguir.</p>
+        <figure class="chart" style="margin-left:0;margin-right:0">
+          <figcaption class="chart-title">Impresiones en Google por sección del sitio</figcaption>
+          <div class="stack" role="img" aria-label="Productos 29.7 %, servicios 24.3 %, blog 20.0 %, resto de páginas 19.7 % y proyectos 6.3 %">
+            <span class="s-prod" style="width:29.7%">Productos 29.7 %</span>
+            <span class="s-serv" style="width:24.3%">Servicios 24.3 %</span>
+            <span class="s-blog" style="width:20%">Blog 20.0 %</span>
+            <span class="s-rest" style="width:19.7%">Resto</span>
+            <span class="s-proj" style="width:6.3%" title="Proyectos 6.3 %">6.3</span>
+          </div>
+          <ul class="legend">
+            <li><i class="sq" style="background:var(--y)"></i>Proyectos: 6.3 % (389 de 6,220)</li>
+            <li><i class="sq" style="background:#3a3a36"></i>Productos, servicios y blog: 74 %</li>
+          </ul>
+          <p class="src">Fuente: Search Console, sep.–nov. 2026, suma de impresiones por página. «Resto» es la diferencia hasta el 100 %.</p>
+        </figure>
+
+        <figure class="chart" style="margin-left:0;margin-right:0">
+          <figcaption class="chart-title">Las búsquedas genéricas casi no daban visitas</figcaption>
+          <div class="bar-row"><span>Clics por el nombre de la empresa</span><span class="bar"><i style="width:77%"></i></span><b>77 %</b></div>
+          <div class="bar-row"><span>Clics por búsquedas sin marca</span><span class="bar"><i class="y" style="width:23%"></i></span><b>23 %</b></div>
+          <p style="margin:.8rem 0 0;font-size:.9rem">30 de los 39 clics que Google atribuye a una búsqueda concreta venían del nombre de la empresa: la encontraba quien ya la conocía. Las búsquedas sin marca dieron 1,301 impresiones y solo 9 clics.</p>
+          <p class="src">Fuente: Search Console, sep.–nov. 2026.</p>
+        </figure>
+
+        <p><strong>Y no había ninguna medición</strong>, a propósito, para no poner un banner de cookies. Nadie sabía qué canal ni qué página traía cada consulta.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s2">
+      <header><span class="num">02</span><h2 id="s2">Mi rol y las restricciones</h2></header>
+      <div class="cs-body">
+        <p>Fui el <strong>desarrollador único</strong>, en contacto con la empresa a través de su responsable. Las decisiones de negocio (qué tamaño de obra es rentable, qué se promete a los trabajos pequeños) quedaron documentadas como preguntas para la empresa, no como suposiciones mías.</p>
+        <ul class="rules">
+          <li><span><strong>Sitio estático (Astro)</strong> en un hosting compartido con cPanel, subido a mano en un ZIP. El correo vive en el mismo servidor: nada podía tocar el DNS.</span></li>
+          <li><span><strong>Cero JavaScript por norma.</strong> Las únicas excepciones son el antispam del formulario y, desde este trabajo, la analítica.</span></li>
+          <li><span><strong>Sin banner de cookies</strong>, con un aviso de privacidad que describe exactamente lo que hace el sitio (Ley de Protección de Datos Personales del Perú).</span></li>
+          <li><span><strong>Nada sin fuente:</strong> cada cifra publicada sale de una obra documentada o de la carta de presentación de la empresa, y queda registrada en un documento de trazabilidad.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s3">
+      <header><span class="num">03</span><h2 id="s3">Enfoque</h2></header>
+      <div class="cs-body">
+        <p>Tres frentes, en este orden:</p>
+        <div class="grid3">
+          <div class="box y"><span class="n">1</span><h3>Atraer</h3><ul><li>Páginas por sector (salud; industria, minería y energía; edificios corporativos), solo donde hay obras publicadas.</li><li>Un mensaje de portada que nombra a ese cliente.</li><li>Dos caminos en Contacto: obra completa → formulario; equipo suelto → WhatsApp con fotos.</li></ul></div>
+          <div class="box"><span class="n">2</span><h3>Calificar</h3><ul><li>Cuatro preguntas en el formulario, solo dos obligatorias.</li><li>«[Proyecto grande]» en el asunto del correo.</li><li>El nombre de la página en el mensaje de WhatsApp y en el asunto de los correos.</li></ul></div>
+          <div class="box"><span class="n">3</span><h3>Medir</h3><ul><li>Analítica sin cookies, con cada clic de contacto contado.</li><li>Un registro de consultas que lleva la empresa, con el resultado de cada una.</li><li>Un informe mensual que lo cruza todo.</li></ul></div>
+        </div>
+
+        <h3>Decisiones clave y por qué</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Decisión</th><th scope="col">Por qué</th></tr></thead>
+            <tbody>
+              <tr><td>Umami Cloud (plan gratuito) en lugar de Google Analytics 4</td><td>Sin cookies, así que sin banner, y cuenta clics por botón. GA4 habría exigido consentimiento y reescribir el aviso de privacidad. Umami en servidor propio necesitaba PostgreSQL, que el hosting no ofrece.</td></tr>
+              <tr><td>El build falla si un enlace de WhatsApp, correo o teléfono no se mide</td><td>Un botón nuevo sin medir dejaría los totales incompletos sin que nadie lo notara.</td></tr>
+              <tr><td>Página de origen dentro del mensaje de WhatsApp y del asunto del correo</td><td>Esos canales no pasan por el servidor: es la única forma de saber desde dónde escribió alguien.</td></tr>
+              <tr><td>Solo dos preguntas obligatorias</td><td>Cada campo obligatorio cuesta envíos. Tipo de cliente y tamaño bastan para separar una obra de un equipo.</td></tr>
+              <tr><td>«[Proyecto grande]» en el asunto</td><td>La empresa trabaja en su bandeja: una regla de Outlook la ordena sin cambiar de herramienta.</td></tr>
+              <tr><td>Sectores solo con obras publicadas</td><td>Una página de sector vacía contradice lo que promete. Se descartaron mercados que la empresa no podía respaldar con obras.</td></tr>
+              <tr><td>Una ficha por obra</td><td>El comprador busca la obra concreta. Se separaron diez fichas que agrupaban hospitales y laboratorios por constructora.</td></tr>
+              <tr><td>Hoja de cálculo en lugar de CRM</td><td>La empresa ya usa Excel: un minuto por consulta, sin datos personales, con las mismas listas que el formulario.</td></tr>
+              <tr><td>Línea base antes de subir los cambios</td><td>Sin «antes» no hay caso de estudio.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s4">
+      <header><span class="num">04</span><h2 id="s4">Qué construí</h2></header>
+      <div class="cs-body">
+        <figure class="diagram" style="margin-left:0;margin-right:0">
+          <svg viewBox="0 0 980 470" role="img" aria-labelledby="diag-t">
+            <title id="diag-t">Arquitectura: el visitante llega al sitio estático. El sitio envía visitas y clics de contacto a la analítica sin cookies, el formulario calificado al servidor, y los mensajes de WhatsApp y correo con la página de origen a la bandeja de la empresa. El servidor envía el correo con «[Proyecto grande]» a la bandeja y guarda un CSV de solicitudes. La bandeja alimenta el registro de consultas. El informe mensual cruza Search Console, el registro del servidor, la analítica, el CSV y el registro de consultas.</title>
+            <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1a1a1a"/></marker></defs>
+            <g font-family="Space Grotesk, system-ui, sans-serif" font-size="14" text-anchor="middle">
+              <g stroke="#1a1a1a" stroke-width="2" fill="none" marker-end="url(#ar)">
+                <path d="M150 230 H192"/>
+                <path d="M270 204 V70 H402"/>
+                <path d="M342 230 H402"/>
+                <path d="M552 214 L602 160"/>
+                <path d="M552 246 L602 296"/>
+                <path d="M270 256 V330 H602" stroke-dasharray="6 5"/>
+                <path d="M677 348 V392"/>
+                <path d="M552 70 H780 V204"/>
+                <path d="M752 140 L790 204"/>
+                <path d="M752 418 H860 V258"/>
+                <path d="M880 104 V204"/>
+              </g>
+              <g fill="#fff" stroke="#1a1a1a" stroke-width="2.5">
+                <rect x="10" y="204" width="140" height="52"/>
+                <rect x="194" y="204" width="148" height="52"/>
+                <rect x="404" y="44" width="148" height="52"/>
+                <rect x="404" y="204" width="148" height="52"/>
+                <rect x="604" y="114" width="148" height="52"/>
+                <rect x="604" y="296" width="148" height="52"/>
+                <rect x="604" y="394" width="148" height="52"/>
+                <rect x="806" y="52" width="160" height="52"/>
+                <rect x="766" y="206" width="200" height="52" fill="#ebd17c"/>
+              </g>
+              <text x="80" y="235">Visitante</text>
+              <text x="268" y="235">Sitio estático</text>
+              <text x="478" y="66">Analítica</text><text x="478" y="84" font-size="12">sin cookies</text>
+              <text x="478" y="226">Servidor (PHP)</text><text x="478" y="244" font-size="12">formulario calificado</text>
+              <text x="678" y="136">CSV de</text><text x="678" y="154" font-size="12">solicitudes</text>
+              <text x="678" y="318">Bandeja</text><text x="678" y="336" font-size="12">«[Proyecto grande]»</text>
+              <text x="678" y="416">Registro de</text><text x="678" y="434" font-size="12">consultas (Excel)</text>
+              <text x="886" y="74">Search Console</text><text x="886" y="92" font-size="12">y registro de Apache</text>
+              <text x="866" y="237" font-weight="700">Informe mensual</text>
+              <g font-size="11" fill="#55554f">
+                <text x="336" y="58">visitas y clics de contacto</text>
+                <text x="436" y="322">WhatsApp y correo con la página de origen</text>
+              </g>
+            </g>
+          </svg>
+        </figure>
+
+        <div class="two-col">
+          <div>
+            <h3>En el sitio</h3>
+            <ul>
+              <li><strong>Páginas de sector</strong> con cifras y alcance, todo con fuente; las obras del sector y un selector para pasar a otro, sin JavaScript.</li>
+              <li><strong>Submenú de Proyectos</strong> con los sectores y su número de obras, contado en cada build.</li>
+              <li><strong>33 fichas de obra</strong>; cada una enlaza a su sector y a sus obras hermanas.</li>
+              <li><strong>Formulario calificado</strong>, validado contra una lista blanca en el servidor.</li>
+              <li><strong>Contacto con dos caminos</strong>, según el tamaño del trabajo.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Fuera del sitio</h3>
+            <ul>
+              <li><strong>Registro de consultas</strong> (xlsx) generado desde las mismas listas que el formulario: resume por canal, tamaño, tipo de cliente y sector, y calcula cuántas llegaron a cotización y cuántas se ganaron.</li>
+              <li><strong>Informe mensual en Python</strong> que cruza Search Console (API), Umami, el registro de Apache, el CSV del formulario y el registro de consultas. Guarda un resumen sin datos personales y genera un HTML y una versión anónima.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>1,760 enlaces de contacto, todos medidos</h3>
+        <p>Cada enlace lleva su canal y su posición (cabecera, pie, botón flotante, formulario…). Si alguien añade un botón sin medir, el build falla.</p>
+        <div class="channels" role="img" aria-label="656 enlaces de correo, 656 de teléfono y 448 de WhatsApp">
+          <span style="width:37.3%;background:#fff">Correo · 656</span>
+          <span style="width:37.3%;background:var(--y-soft)">Teléfono · 656</span>
+          <span style="width:25.4%;background:var(--y)">WhatsApp · 448</span>
+        </div>
+
+        <h3>Un esquema, tres consumidores</h3>
+        <p>Una sola definición de las preguntas de calificación alimenta el formulario, la lista blanca del servidor y la hoja de cálculo. Así el formulario y la hoja hablan el mismo idioma y no pueden divergir.</p>
+
+        <h3>Calidad</h3>
+        <div class="checks">
+          <div class="check"><strong>187/187</strong><span>batería del formulario, en Docker igual al hosting</span></div>
+          <div class="check"><strong>33/33</strong><span>navegador real con el antispam</span></div>
+          <div class="check"><strong>106/106</strong><span>redirecciones del sitio antiguo</span></div>
+        </div>
+        <p>Además, tres comprobaciones hacen fallar el build: enlaces, títulos y eventos de analítica. El aviso de privacidad se redactó frase a frase desde la documentación del proveedor de analítica, y queda pendiente de revisión legal.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s5">
+      <header><span class="num">05</span><h2 id="s5">Línea base</h2></header>
+      <div class="cs-body">
+        <p>Medida antes de subir los cambios, para poder comparar.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Métrica</th><th scope="col">Sep.–nov. 2026</th><th scope="col">Fuente</th></tr></thead>
+            <tbody>
+              <tr><td>Clics desde Google</td><td class="num">172</td><td>Search Console</td></tr>
+              <tr><td>Impresiones</td><td class="num">5,052</td><td>Search Console</td></tr>
+              <tr><td>Posición media</td><td class="num">10.6</td><td>Search Console</td></tr>
+              <tr><td>Impresiones de páginas de proyectos</td><td class="num">6.3 % (389 de 6,220)</td><td>Search Console, suma por página</td></tr>
+              <tr><td>Impresiones de productos / servicios / blog</td><td class="num">29.7 / 24.3 / 20.0 %</td><td>Search Console</td></tr>
+              <tr><td>Clics por búsquedas de marca</td><td class="num">77 % (30 de 39)</td><td>Search Console, sobre los atribuidos a una búsqueda</td></tr>
+              <tr><td>Consultas grandes</td><td class="num">3 de 12 (25 %)</td><td>Recuento de la empresa</td></tr>
+              <tr><td>Visitas, clics de contacto, tasa de cierre</td><td class="empty">sin dato</td><td>No se medían</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="src">Search Console no atribuye a una búsqueda concreta las de poco volumen; por eso los clics de marca y sin marca suman menos que el total.</p>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s6">
+      <header><span class="num">06</span><h2 id="s6">Resultados</h2></header>
+      <div class="cs-body">
+        <p><strong>Pendientes.</strong> Se completan a los 3 y a los 6 meses de la subida, con las mismas fuentes. No se adelanta ningún resultado.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Métrica</th><th scope="col">Antes</th><th scope="col">A los 3 meses</th><th scope="col">A los 6 meses</th></tr></thead>
+            <tbody>
+              <tr><td>Consultas grandes sobre el total</td><td class="num">3 de 12 (25 %)</td><td class="empty">pendiente</td><td class="empty">pendiente</td></tr>
+              <tr><td>Impresiones de páginas de sector y de proyectos</td><td class="num">6.3 %</td><td class="empty">pendiente</td><td class="empty">pendiente</td></tr>
+              <tr><td>Clics de contacto desde páginas de sector y de proyecto</td><td class="empty">sin dato</td><td class="empty">pendiente</td><td class="empty">pendiente</td></tr>
+              <tr><td>Consultas cotizadas → ganadas</td><td class="empty">sin dato</td><td class="empty">pendiente</td><td class="empty">pendiente</td></tr>
+              <tr><td>Canal de las consultas grandes</td><td class="empty">sin dato</td><td class="empty">pendiente</td><td class="empty">pendiente</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Reglas al rellenarla</h3>
+        <ul class="rules">
+          <li><span>Números absolutos junto a los porcentajes: «de 3 de 12 a 6 de 14» dice más que «+100 %».</span></li>
+          <li><span>Cada cifra con su fuente y su periodo.</span></li>
+          <li><span>No atribuir a los cambios lo que puede ser estacionalidad.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s7">
+      <header><span class="num">07</span><h2 id="s7">Qué demuestra</h2></header>
+      <div class="cs-body">
+        <div class="grid3">
+          <div class="box y"><h3>Habilidades</h3><ul><li>Traducir un problema comercial («demasiados trabajos pequeños») en cambios de contenido, de producto y de medición.</li><li>Analítica respetuosa con la privacidad.</li><li>Esquemas compartidos entre frontend, backend y herramientas de negocio.</li><li>Pruebas automatizadas sobre un sitio estático y un backend PHP.</li><li>Trazabilidad de cada dato publicado.</li></ul></div>
+          <div class="box"><h3>Límites</h3><ul><li>La analítica no ve a quien bloquea el script.</li><li>El registro de consultas depende de que la empresa lo rellene.</li><li>Los volúmenes son pequeños: los porcentajes se mueven mucho con pocas consultas.</li><li>Las fichas separadas comparten la lista de equipos de la fuente, hasta que la empresa dé el alcance real de cada obra.</li></ul></div>
+          <div class="box"><h3>Siguientes pasos</h3><ul><li>Que la empresa decida desde qué tamaño una obra es rentable; hoy el umbral de «[Proyecto grande]» es provisional.</li><li>Fotos reales de las obras.</li><li>Una página de Data Centers, si la empresa autoriza a citar a esos clientes.</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="next">
+      <a class="small-link" href="index.html#proyectos" style="margin:0">← Volver a los proyectos</a>
+      <a class="btn" href="https://gadgle.github.io/cafecity-demo/" style="margin:0">Ver lo mismo aplicado en la demo de Cafecity <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Volver al inicio"><b>gadgle</b><span>.github.io</span></a>
+    <span>© 2026 Josué Llancari · La Molina, Lima</span>
+    <nav aria-label="Redes">
+      <a href="https://github.com/GADGLE">GitHub</a>
+      <a href="https://www.linkedin.com/in/josue-llancari-8a0451210">LinkedIn</a>
+      <a href="mailto:jochilate@hotmail.com">Correo</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
